@@ -2,6 +2,8 @@
 
 A small PyTorch project for learning how training changes **exactly two scalar parameters**, `w` and `b`. The model computes `prediction = w * input_id + b`. Both parameters start at zero on every run. CPU is the default.
 
+For a conceptual walkthrough with screenshots, read [V0: Linear Model](concept.md).
+
 ## Files and running
 
 ```text

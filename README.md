@@ -43,6 +43,8 @@ Use Python 3.10 or newer. CPU is the default; the experiment is small enough to 
 
 Read the [V0 learning guide](https://github.com/aman1sr/build-llm-from-scratch/blob/feat/llm-training-v0/LEARNING_GUIDE.md) for experiment commands, observations, and explanations.
 
+Read [V0: Linear Model concepts](concept.md) for the mathematical model, training flow, batch size, epochs, and model-capacity explanations, with screenshots.
+
 ## How the repository is organized
 
 `my_linear_model_lab` is the local Git root. Version code runs directly from the repository root. `main` contains this overview and the learning roadmap. Each version lives on its own branch with its code, dataset, dependencies, and learning guide. V0 is available on `feat/llm-training-v0`; V1 through V4 are planned.
